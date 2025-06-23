@@ -1,4 +1,4 @@
-FOI Magazine is a self-published boudoir and fashion photography magazine and digital platform based in Kolkata, India. It was founded in 2015 by photographer Sourish Mukherjee, under the creative studio brand Face of India (FOI) Studios, with the mission of showcasing bold, artistic representations of beauty through photography.
+FOI Magazine is a self-published boudoir and fashion photography magazine and digital platform based in Kolkata, India. It was founded in 2017 by photographer Sourish Mukherjee, under the creative studio brand Face of India (FOI) Studios, with the mission of showcasing bold, artistic representations of beauty through photography.
 
 Under Mukherjee’s leadership, FOI has grown into one of the leading names in Indian fine-art and boudoir photography. It operates primarily via [Patreon](https://www.patreon.com/foistudios), where monthly digital magazines (FOI Zines) are released featuring high-resolution photo collections and uncensored behind-the-scenes content.
 
