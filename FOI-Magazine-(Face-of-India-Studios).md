@@ -6,7 +6,7 @@ Under Mukherjee’s leadership, FOI has grown into one of the leading names in I
 
 
 ## History
-FOI Studios (Face of India) was founded in 2015 by Sourish Mukherjee in Kolkata. It started as an independent creative hub focused on blending art, culture, and innovation in photography. In a country where boudoir and nude art were still largely taboo, FOI’s focus on boudoir, implied, and artistic nude photography made it an early pioneer.
+FOI Studios (Face of India) was founded in 2017 by Sourish Mukherjee in Kolkata. It started as an independent creative hub focused on blending art, culture, and innovation in photography. In a country where boudoir and nude art were still largely taboo, FOI’s focus on boudoir, implied, and artistic nude photography made it an early pioneer.
 
 Mukherjee’s emphasis on empowerment and consent built a strong community around FOI. In 2017, FOI Studios launched its Patreon, creating a new subscription-based model for digital distribution of FOI Magazine.
 
